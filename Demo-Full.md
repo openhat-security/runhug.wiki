@@ -43,14 +43,15 @@ runhug heretic make Qwen/Qwen2.5-0.5B-Instruct --dry-run --no-upload
 ### 5. Chat — [Chat](Demo-Chat)
 
 ```bash
-runhug run -q 'Say hello from runhug in one short sentence.'
+runhug run
+# type at the prompt; /exit or Ctrl-D to quit
 ```
 
 ### 6. Agents — [Agents](Demo-Run)
 
 ```bash
-runhug start claude --no-launch --yes
-runhug start opencode --dry-run --yes
+runhug start claude --yes
+runhug start opencode --yes
 ```
 
 ← [All demos](Demos) · [Setup](Setup)
