@@ -40,13 +40,17 @@ runhug heretic
 runhug heretic make Qwen/Qwen2.5-0.5B-Instruct --dry-run --no-upload
 ```
 
-### 5. Run — [Run](Demo-Run)
+### 5. Chat — [Chat](Demo-Chat)
 
 ```bash
-runhug local setup
-runhug run --help
+runhug run -q 'Say hello from runhug in one short sentence.'
+```
+
+### 6. Agents — [Agents](Demo-Run)
+
+```bash
 runhug start claude --no-launch --yes
-runhug proxy --help
+runhug start opencode --dry-run --yes
 ```
 
 ← [All demos](Demos) · [Setup](Setup)
